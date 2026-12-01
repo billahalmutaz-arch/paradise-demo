@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paradise International School – نموذج أولي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f5fa;--card:#fff;--tx:#14233a;--mut:#6b7a90;--line:#e6ecf4;--blue:#1565a8;--navy:#123a6b;--green:#17a673;--orange:#f08a1c;--purple:#7b3fe4;--red:#e5484d;--soft:#f6f9fd;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1726;--card:#14233a;--tx:#e8eef7;--mut:#93a3bb;--line:#223350;--soft:#1a2b46}}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--tx);background-color:var(--bg)}
+button{font-family:inherit;cursor:pointer;border:0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px;padding:10px 20px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:17px;display:flex;align-items:center;gap:10px}
+.logo{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,#fff 30%,#e9b84a 32% 48%,#123a6b 50%);border:2px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.tabs{display:flex;gap:6px;background:var(--soft);padding:4px;border-radius:12px;margin-inline-start:auto}
+.tabs button{padding:8px 18px;border-radius:9px;background:none;color:var(--mut);font-weight:700;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--blue);color:#fff}
+.view{display:none}.view.on{display:block}
+.mgr{display:grid;grid-template-columns:220px 1fr;min-height:calc(100vh - 60px)}
+.side{background:linear-gradient(180deg,#1565a8,#0f4f8c);color:#fff;padding:20px 12px}
+.side .ph{text-align:center;margin-bottom:20px}.side .ph .logo{width:72px;height:72px;margin:0 auto 8px}
+.side .ph b{display:block}.side .ph small{opacity:.75}
+.side a{display:block;padding:10px 14px;border-radius:9px;margin-bottom:4px;font-size:14px;opacity:.9}
+.side a.act{background:#2b83d1;opacity:1;font-weight:700}
+.main{padding:20px;display:grid;gap:16px;align-content:start;min-width:0}
+.hero{background:linear-gradient(135deg,#123a6b,#1b4f8a);color:#fff;border-radius:18px;padding:22px}
+.hero h1{margin:0 0 4px;font-size:26px}.hero p{margin:0 0 16px;opacity:.85}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.hs{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px}
+.hs span{font-size:13px;opacity:.85}.hs b{display:block;font-size:28px}
+.card{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 1px 8px rgba(20,60,110,.08)}
+.card h3{margin:0;font-size:17px}.card .sub{color:var(--mut);font-size:12.5px;margin-bottom:12px}
+.stat span{font-size:13px;color:var(--mut)}.stat b{display:block;font-size:26px;margin:4px 0 8px}
+.bar{height:7px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px}
+.g2{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}.row .n{flex:1;min-width:0}.row .n b{display:block;font-size:14px}.row .n small{color:var(--mut)}
+.av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px;flex:none}
+.chip{font-size:12px;padding:3px 10px;border-radius:20px;font-weight:700;white-space:nowrap}
+.c-red{background:#fde8e9;color:#b4232a}.c-yel{background:#fff1d6;color:#9a5d00}.c-grn{background:#dcf5ea;color:#0d7a53}
+.btn{padding:9px 16px;border-radius:10px;font-weight:700;font-size:14px;color:#fff;background:var(--blue)}
+.btn.o{background:var(--orange)}.btn.g{background:var(--green)}.btn.p{background:var(--purple)}
+.btn[disabled]{opacity:.55;cursor:default}
+.star{display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.rk{font-size:12px;font-weight:800;color:#fff;border-radius:8px;padding:4px 9px}
+.alert{border-radius:12px;padding:12px;margin-bottom:10px;background:#fdecee;border:1px solid #f6c9cc;color:#14233a}
+.alert.w{background:#fff4e2;border-color:#f5d9a6}.alert.b{background:#e6f1fc;border-color:#bcd8f2}
+.alert b{display:block;font-size:14px}.alert p{margin:4px 0 8px;font-size:13px}
+.alert .btn{padding:6px 12px;font-size:13px}
+.voice{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.wave{display:flex;align-items:center;gap:3px;height:34px;flex:1;min-width:120px}
+.wave i{width:4px;background:var(--purple);border-radius:3px;height:8px;opacity:.5}
+.playing .wave i{animation:w .8s ease-in-out infinite alternate;opacity:1}
+@keyframes w{to{height:32px}}@media(prefers-reduced-motion:reduce){.playing .wave i{animation:none;height:20px}}
+.vt{font-size:13px;color:var(--mut);margin-top:10px;min-height:20px}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:720px}
+th{font-size:13px;color:var(--mut);text-align:right;padding:8px;border-bottom:2px solid var(--line)}
+td{padding:8px;border-bottom:1px solid var(--line);font-size:14px;vertical-align:middle}
+input.gr{width:64px;padding:7px;border:1px solid var(--line);border-radius:8px;font:inherit;text-align:center;background:var(--soft);color:var(--tx)}
+.mood{display:flex;gap:6px}
+.mood button{padding:6px 12px;border-radius:20px;background:var(--soft);color:var(--tx);border:1px solid var(--line);font-size:13px;font-weight:600}
+.mood button.s1{background:#dcf5ea;border-color:var(--green);color:#0d7a53}
+.mood button.s2{background:#fff1d6;border-color:var(--orange);color:#9a5d00}
+.mood button.s3{background:#fde8e9;border-color:var(--red);color:#b4232a}
+.pad{padding:20px;max-width:1100px;margin:auto}
+.legend{display:flex;gap:14px;font-size:12.5px;color:var(--mut);margin:0 0 10px;flex-wrap:wrap}
+.phone-wrap{display:grid;place-items:center;padding:24px 12px;gap:14px}
+.phone{width:100%;max-width:390px;background:var(--bg);border-radius:34px;border:8px solid #0e2a4d;overflow:hidden;box-shadow:0 12px 40px rgba(10,40,80,.25)}
+@media(max-width:480px){.phone{border:0;border-radius:0;box-shadow:none}.phone-wrap{padding:0}}
+.ph-h{background:linear-gradient(135deg,#123a6b,#1565a8);color:#fff;padding:18px 16px 54px}
+.ph-h small{opacity:.8}.ph-h h2{margin:2px 0 0;font-size:19px}
+.ph-b{padding:0 14px 16px;margin-top:-40px;display:grid;gap:12px}
+.kid{display:flex;gap:12px;align-items:center}.kid .av{width:54px;height:54px;font-size:20px;background:var(--blue)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini .card{padding:12px}
+.mini b{font-size:22px;display:block}.mini span{font-size:12.5px;color:var(--mut)}
+.sub-r{display:flex;justify-content:space-between;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.sub-r:last-child{border:0}
+.wa{background:#e5ddd5;border-radius:16px;padding:12px;color:#111}
+.wa .hd{font-size:12px;color:#075e54;font-weight:700;margin-bottom:8px;display:flex;justify-content:space-between}
+.bub{background:#d9fdd3;border-radius:12px 12px 12px 2px;padding:10px 12px;font-size:13.5px;line-height:1.8;box-shadow:0 1px 1px rgba(0,0,0,.15)}
+.bub time{display:block;text-align:left;font-size:11px;color:#667;margin-top:4px}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#123a6b;color:#fff;padding:10px 20px;border-radius:12px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9}
+.toast.on{opacity:1}
+@media(max-width:900px){.mgr{grid-template-columns:1fr}.side{display:none}.g4{grid-template-columns:1fr 1fr}.g2{grid-template-columns:1fr}.tabs{margin:0;width:100%}.tabs button{flex:1;padding:8px 6px;font-size:13px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo"></span>Paradise International School</div>
+  <nav class="tabs" role="tablist" aria-label="تبديل الواجهة">
+    <button role="tab" data-v="mgr" aria-selected="true">لوحة المدير</button>
+    <button role="tab" data-v="tch" aria-selected="false">واجهة المعلم</button>
+    <button role="tab" data-v="par" aria-selected="false">واجهة ولي الأمر</button>
+  </nav>
+</header>
+
+<!-- المدير -->
+<section class="view on" id="mgr"><div class="mgr">
+  <aside class="side">
+    <div class="ph"><div class="logo"></div><b>Paradise Int’l</b><small>مدير المدرسة</small></div>
+    <a class="act">لوحة التحكم</a><a>الطلاب</a><a>المعلمون</a><a>الفصول</a><a>الرسوم</a><a>الحضور والغياب</a><a>الدرجات</a><a>الإعدادات</a>
+  </aside>
+  <div class="main">
+    <div class="hero">
+      <h1>أهلاً بعودتك يا أستاذ معتز</h1><p>نظرة سريعة على المدرسة اليوم – الخميس 15 أكتوبر 2026</p>
+      <div class="g4">
+        <div class="hs"><span>إجمالي الطلاب</span><b>1,420</b></div>
+        <div class="hs"><span>حضور اليوم</span><b>94.5%</b></div>
+        <div class="hs"><span>الرسوم المحصلة</span><b>78%</b></div>
+        <div class="hs"><span>طاقم العمل الحاضر</span><b>84 / 88</b></div>
+      </div>
+    </div>
+    <div class="g4">
+      <div class="card stat"><span>الطلاب النشطون</span><b>1,392</b><div class="bar"><i style="width:98%;background:var(--blue)"></i></div></div>
+      <div class="card stat"><span>عدد الفصول</span><b>48</b><div class="bar"><i style="width:85%;background:var(--green)"></i></div></div>
+      <div class="card stat"><span>تسجيلات جديدة</span><b>32</b><div class="bar"><i style="width:12%;background:#e6b422"></i></div></div>
+      <div class="card stat"><span>رسوم مستحقة هذا الشهر</span><b>480,000 ج.م</b><div class="bar"><i style="width:70%;background:var(--orange)"></i></div></div>
+    </div>
+    <div class="g2">
+      <div class="card">
+        <h3>الغياب الصباحي</h3><div class="sub">جاهز للإرسال لأولياء الأمور عبر واتساب</div>
+        <div id="abs"></div>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap">
+          <button class="btn g" id="sendAbs"></button><small style="color:var(--mut)" id="absNote"></small>
+        </div>
+      </div>
+      <div class="card">
+        <h3>نجوم الشهر من المعلمين</h3><div class="sub">الأعلى تقييماً من الطلاب وأولياء الأمور</div>
+        <div class="star"><span class="rk" style="background:#e6b422">1</span><span class="av" style="background:#1565a8">هـ</span><div class="n" style="flex:1"><b>أ. هالة عبد الرحمن</b><small>الرياضيات – الصف السادس</small></div><b>4.9</b></div>
+        <div class="star"><span class="rk" style="background:#98a2b3">2</span><span class="av" style="background:#17a673">ط</span><div class="n" style="flex:1"><b>أ. طارق فؤاد</b><small>العلوم – الصف التاسع</small></div><b>4.8</b></div>
+        <div class="star"><span class="rk" style="background:#c9804a">3</span><span class="av" style="background:#7b3fe4">ن</span><div class="n" style="flex:1"><b>أ. نهى سليمان</b><small>اللغة العربية – الصف الرابع</small></div><b>4.7</b></div>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="card">
+        <h3>تنبيهات الذكاء الاصطناعي</h3><div class="sub">مؤشرات تحتاج تدخلاً مبكراً</div>
+        <div class="alert"><b>يوسف أحمد – الصف الخامس: انخفاض في الرياضيات</b><p>تراجع من 88% إلى 61% خلال 4 أسابيع، مع زيادة في حالة «مشتت».</p><button class="btn o" data-toast="تم إرسال التنبيه إلى المرشدة النفسية">إرسال للمرشدة</button></div>
+        <div class="alert w"><b>سارة علي – الصف الثامن: تأخر متكرر</b><p>تأخرت 5 مرات هذا الشهر، وتزامن ذلك مع انخفاض درجات اللغة الإنجليزية.</p><button class="btn o" data-toast="تم تحديد موعد اتصال مع ولي الأمر">اتصال بولي الأمر</button></div>
+        <div class="alert b"><b>الصف الثالث: تحسن ملحوظ في العلوم</b><p>ارتفع متوسط الفصل 9% بعد تطبيق الأنشطة العملية.</p></div>
+      </div>
+      <div class="card" id="vcard">
+        <h3>التقرير الصوتي الشهري</h3><div class="sub">ملخص أكتوبر بصوت المساعد الذكي (محاكاة)</div>
+        <div class="voice"><button class="btn p" id="vbtn">تشغيل التقرير</button><div class="wave" id="wave"></div><small id="vtime" style="color:var(--mut)">0:00 / 0:24</small></div>
+        <div class="bar" style="margin-top:12px"><i id="vbar" style="width:0;background:var(--purple)"></i></div>
+        <div class="vt" id="vtext"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- المعلم -->
+<section class="view" id="tch"><div class="pad">
+  <div class="card">
+    <h3>رصد اليوم – الصف السادس (أ) – الرياضيات</h3>
+    <div class="sub">أدخل درجة اليوم من 10 واختر الحالة النفسية. الرسم الصغير يعرض آخر 6 قراءات.</div>
+    <p class="legend"><span>● هادئ = 3</span><span>● متوتر = 2</span><span>● مشتت = 1</span></p>
+    <div class="tw"><table><thead><tr><th>الطالب</th><th>درجة اليوم / 10</th><th>الحالة النفسية</th><th>تطور الحالة</th></tr></thead><tbody id="stu"></tbody></table></div>
+    <div style="margin-top:14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn g" id="saveT">حفظ الرصد</button><small style="color:var(--mut)" id="tsum"></small></div>
+  </div>
+</div></section>
+
+<!-- ولي الأمر -->
+<section class="view" id="par"><div class="phone-wrap">
+  <div class="phone">
+    <div class="ph-h"><small>مرحباً أ. محمود</small><h2>متابعة ابنك</h2></div>
+    <div class="ph-b">
+      <div class="card kid"><div class="av">ك</div><div><b>كريم محمود علي</b><br><small style="color:var(--mut)">الصف الرابع (ب) – رقم القيد 20418</small></div></div>
+      <div class="mini">
+        <div class="card"><span>المعدل العام</span><b style="color:var(--green)">3.95</b></div>
+        <div class="card"><span>أيام الغياب</span><b style="color:var(--red)">3 أيام</b></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:15px;margin-bottom:6px">الدرجات الأخيرة</h3>
+        <div class="sub-r"><span>الرياضيات</span><b>47 / 50</b></div>
+        <div class="sub-r"><span>اللغة العربية</span><b>45 / 50</b></div>
+        <div class="sub-r"><span>العلوم</span><b>49 / 50</b></div>
+        <div class="sub-r"><span>اللغة الإنجليزية</span><b>44 / 50</b></div>
+      </div>
+      <div class="card">
+        <h3 style="font-size:15px">الرسوم المتبقية</h3>
+        <div style="display:flex;justify-content:space-between;margin:8px 0 6px"><b style="font-size:24px;color:var(--orange)">18,500 ج.م</b><small style="color:var(--mut);align-self:end">من 37,000</small></div>
+        <div class="bar"><i style="width:50%;background:var(--orange)"></i></div>
+        <small style="color:var(--mut)">القسط القادم يستحق في 1 نوفمبر 2026</small>
+      </div>
+      <div class="wa">
+        <div class="hd"><span>معاينة رسالة واتساب التلقائية</span><span>Paradise</span></div>
+        <div class="bub">السلام عليكم أ. محمود،<br>نود تذكيركم بأن القسط الثاني من رسوم الطالب <b>كريم</b> بقيمة <b>18,500 ج.م</b> يستحق في 1 نوفمبر.<br>للسداد: التحويل البنكي ثم رفع الإيصال من التطبيق.<br>شكراً لتعاونكم – إدارة مدرسة بارادايس الدولية.<time>9:15 ص ✓✓</time></div>
+        <button class="btn g" style="width:100%;margin-top:10px" data-toast="تمت محاكاة إرسال الرسالة">إرسال تجريبي</button>
+      </div>
+    </div>
+  </div>
+</div></section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('on'),2200)}
+$$('[data-toast]').forEach(b=>b.onclick=()=>toast(b.dataset.toast));
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));$$('.view').forEach(v=>v.classList.toggle('on',v.id===b.dataset.v));scrollTo(0,0)});
+
+/* الغياب */
+const cols=['#1565a8','#17a673','#7b3fe4','#f08a1c','#e5484d','#0f8b9c'];
+const abs=[['يوسف أحمد','الصف الخامس','غائب',0],['سارة علي','الصف الثامن','متأخرة 8:15','y'],['عمر حسن','الصف الثالث','غائب – إجازة مرضية','r'],['ليلى إبراهيم','الصف العاشر','غائبة',0],['آدم خالد','الصف الأول','غائب',0],['مريم سامي','الصف السابع','غائبة',0]].map((a,i)=>({n:a[0],g:a[1],s:a[2],t:a[3],c:cols[i%6],on:true,sent:false}));
+function drawAbs(){
+  $('#abs').innerHTML=abs.map((a,i)=>`<label class="row"><input type="checkbox" data-i="${i}" ${a.on?'checked':''} ${a.sent?'disabled':''}><span class="av" style="background:${a.c}">${a.n[0]}</span><span class="n"><b>${a.n}</b><small>${a.g}</small></span><span class="chip ${a.sent?'c-grn':a.t==='y'?'c-yel':'c-red'}">${a.sent?'تم الإرسال':a.s}</span></label>`).join('');
+  $$('#abs input').forEach(c=>c.onchange=()=>{abs[c.dataset.i].on=c.checked;upd()});upd();
+}
+function upd(){const n=abs.filter(a=>a.on&&!a.sent).length;$('#sendAbs').textContent=`إرسال رسائل الغياب (${n})`;$('#sendAbs').disabled=!n;$('#absNote').textContent=n?'سيصل لولي الأمر نص جاهز عبر واتساب':'لا توجد رسائل في الانتظار'}
+$('#sendAbs').onclick=()=>{const n=abs.filter(a=>a.on&&!a.sent).length;abs.forEach(a=>{if(a.on)a.sent=true});drawAbs();toast(`تم إرسال ${n} رسالة إلى أولياء الأمور`)};
+drawAbs();
+
+/* التقرير الصوتي */
+$('#wave').innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${(i%7)*.1}s"></i>`).join('');
+const script=[[0,'ارتفع متوسط الحضور في أكتوبر إلى 94.5% بزيادة 1.2%.'],[7,'تم تحصيل 78% من الرسوم، ومتبقٍ 480 ألف جنيه.'],[14,'تم رصد 5 تنبيهات أكاديمية، أبرزها انخفاض الرياضيات في الصف الخامس.'],[20,'أعلى المعلمين تقييماً هذا الشهر: أ. هالة عبد الرحمن.']];
+let vt=0,vi=null;const D=24,f=s=>`0:${String(s).padStart(2,'0')}`;
+$('#vbtn').onclick=()=>{
+  if(vi){clearInterval(vi);vi=null;$('#vcard').classList.remove('playing');$('#vbtn').textContent='متابعة التشغيل';return}
+  if(vt>=D)vt=0;$('#vcard').classList.add('playing');$('#vbtn').textContent='إيقاف مؤقت';
+  vi=setInterval(()=>{vt++;$('#vbar').style.width=vt/D*100+'%';$('#vtime').textContent=f(vt)+' / '+f(D);
+    const l=[...script].reverse().find(s=>s[0]<=vt);$('#vtext').textContent=l?l[1]:'';
+    if(vt>=D){clearInterval(vi);vi=null;$('#vcard').classList.remove('playing');$('#vbtn').textContent='إعادة التشغيل'}},1000)};
+
+/* المعلم */
+const names=['أحمد سامي','مريم يوسف','عمر خالد','ليلى حسن','يوسف إبراهيم','سلمى طارق','كريم محمود','نور الدين','هنا عادل','زياد مصطفى'];
+const hist=[[3,3,2,3,3],[2,2,1,2,2],[3,2,3,3,3],[1,2,1,1,2],[2,1,1,2,1],[3,3,3,2,3],[3,3,3,3,3],[2,3,2,2,3],[3,2,3,3,2],[1,1,2,1,2]];
+const grades=[9,7,8,6,5,10,9,8,7,6];
+const st=names.map((n,i)=>({n,g:grades[i],m:hist[i].at(-1),h:[...hist[i]],c:cols[i%6]}));
+const lab={3:'هادئ',2:'متوتر',1:'مشتت'},cls={3:'s1',2:'s2',1:'s3'},clr={3:'#17a673',2:'#f08a1c',1:'#e5484d'};
+function spark(h){const w=110,ht=34,p=4,d=h.slice(-6),x=i=>p+i*(w-2*p)/Math.max(d.length-1,1),y=v=>ht-p-(v-1)*(ht-2*p)/2;
+  return `<svg width="${w}" height="${ht}" viewBox="0 0 ${w} ${ht}" aria-label="تطور الحالة"><polyline fill="none" stroke="#1565a8" stroke-width="2" points="${d.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>${d.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${clr[v]}"/>`).join('')}</svg>`}
+function drawT(){
+  $('#stu').innerHTML=st.map((s,i)=>`<tr><td><span style="display:flex;align-items:center;gap:10px"><span class="av" style="background:${s.c}">${s.n[0]}</span>${s.n}</span></td><td><input class="gr" type="number" min="0" max="10" value="${s.g}" data-i="${i}" aria-label="درجة ${s.n}"></td><td><div class="mood">${[3,2,1].map(v=>`<button data-i="${i}" data-m="${v}" class="${s.m===v?cls[v]:''}">${lab[v]}</button>`).join('')}</div></td><td>${spark(s.h)}</td></tr>`).join('');
+  $$('#stu input').forEach(e=>e.onchange=()=>{st[e.dataset.i].g=Math.min(10,Math.max(0,+e.value||0));sum()});
+  $$('#stu .mood button').forEach(b=>b.onclick=()=>{const s=st[b.dataset.i];s.m=+b.dataset.m;s.h[s.h.length-1]=s.m;drawT();sum()});sum()}
+function sum(){const a=st.reduce((t,s)=>t+s.g,0)/st.length,w=st.filter(s=>s.m<3).length;$('#tsum').textContent=`متوسط اليوم ${a.toFixed(1)} / 10 – ${w} طلاب يحتاجون متابعة`}
+$('#saveT').onclick=()=>toast('تم حفظ رصد اليوم');
+drawT();
+</script>
+</body>
+</html>
